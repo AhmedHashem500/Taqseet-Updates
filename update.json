@@ -34,7 +34,7 @@
     "الأمان": "كل تحديث يُتحقق منه عبر SHA-256 قبل التثبيت. هذا الملف عام لكنه لا يحوي إلا معرّفات مشفّرة. يُستبدل ملف الـ jar فقط دون لمس ملف exe أو قاعدة بيانات العميل.",
     "ملاحظة_فنية": "أي مفتاح يبدأ بشرطة سفلية _ هو شرح فقط ويتجاهله التطبيق. لوحة التحكم تحافظ على هذا الشرح عند الحفظ."
   },
-  "default": "4.4.54",
+  "default": "4.4.55",
   "versions": {
     "4.4.4": {
       "url": "https://raw.githubusercontent.com/AhmedHashem500/Taqseet-Updates/main/Taqseet-Version4-4.4.4.jar",
@@ -252,12 +252,17 @@
       "url": "https://raw.githubusercontent.com/AhmedHashem500/Taqseet-Updates/main/Taqseet-Version4-4.4.54.jar",
       "sha256": "f40844a2c64894a9f5aaadab1de2d8a9725a53e36a5326aebbe7811bebcc35ed",
       "notes": "الإصدار 4.4.54 — تحسينات داخلية:\n\n• مفيش أي تغيير في الشاشات ولا في طريقة الشغل.\n• تحسينات في استقرار البرنامج وفي وصول التحديثات."
+    },
+    "4.4.55": {
+      "url": "https://raw.githubusercontent.com/AhmedHashem500/Taqseet-Updates/main/Taqseet-Version4-4.4.55.jar",
+      "sha256": "35010fa8a9556c5901df8fa6961698d6250246b32897e818acec84685b316930",
+      "notes": "الإصدار 4.4.55 — شاشة التحصيل:\n\n• زرار «تأجيل الأقساط شهر» بقى اسمه «إضافة قسط في الآخر»، ورجع يشتغل على القسط المتحصّل كمان، وعمولة المندوب عن الشهر ده بترجع تتخصم لوحدها.\n• البرنامج بيفتح أسرع لما الإنترنت يبقى بطيء أو مش بيرد."
     }
   },
   "devices": {
-    "45ebf13f032cf3a91bd000480e77f72ad983d8bcb91e56be02424086336e2bb9": "4.4.54",
-    "50c818a5f8dbc48946fc85b2ef56cb792b6deaf2a7b7780ac3636e7ebc781cbe": "4.4.54",
-    "b685554b44184201183eb85b404b4fc1ca895b0a271f6dac3b03a0dd80e303e2": "4.4.54"
+    "45ebf13f032cf3a91bd000480e77f72ad983d8bcb91e56be02424086336e2bb9": "4.4.55",
+    "50c818a5f8dbc48946fc85b2ef56cb792b6deaf2a7b7780ac3636e7ebc781cbe": "4.4.55",
+    "b685554b44184201183eb85b404b4fc1ca895b0a271f6dac3b03a0dd80e303e2": "4.4.55"
   },
   "names": {
     "45ebf13f032cf3a91bd000480e77f72ad983d8bcb91e56be02424086336e2bb9": "My device",
